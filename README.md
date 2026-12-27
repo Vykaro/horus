@@ -1,4 +1,5 @@
 # Hórus — vigia local do PC
+<p align="center"><img src="horus.png" alt="Hórus" width="320"></p>
 
 Vigia local do PC feito pela Teto (assistente de IA) e pelo Victor:
 amostra CPU/GPU/discos/processos e grava um arquivo JSON de alerta em
