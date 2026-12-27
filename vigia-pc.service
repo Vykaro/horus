@@ -1,0 +1,12 @@
+[Unit]
+Description=Vigia local do PC (alertas para a Teto via ~/Teto)
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 %h/.local/bin/vigia_pc.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
